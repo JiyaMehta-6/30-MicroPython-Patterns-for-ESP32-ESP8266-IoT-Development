@@ -1,0 +1,17 @@
+Concept
+
+Writing data to the ESP flash filesystem.
+
+Creating persistent logs.
+
+Problem it Solves
+
+Devices sometimes need to store data locally, especially when:
+
+cloud connectivity is unavailable
+
+historical data must be retained
+
+debugging information is required
+
+This example logs sensor readings to a file.

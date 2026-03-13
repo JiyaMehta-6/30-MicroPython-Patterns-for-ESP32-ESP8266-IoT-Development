@@ -1,0 +1,17 @@
+Concept
+
+Loading device settings during startup.
+
+Using a configuration file to control runtime behavior.
+
+Problem it Solves
+
+Many embedded systems must load settings automatically when the device boots, such as:
+
+operation mode
+
+network configuration
+
+sensor intervals
+
+This example loads settings during boot.

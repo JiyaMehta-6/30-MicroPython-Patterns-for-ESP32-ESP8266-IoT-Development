@@ -1,0 +1,17 @@
+Concept
+
+Using the ESP WiFi radio to scan nearby wireless networks.
+
+Reading network metadata like SSID and signal strength (RSSI).
+
+Problem it Solves
+
+Devices sometimes need to:
+
+Select the strongest available network
+
+Display available networks for device setup
+
+Diagnose signal strength problems
+
+This example scans and lists nearby WiFi networks.

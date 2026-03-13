@@ -1,0 +1,12 @@
+Concept
+
+Saving configuration data to internal flash storage.
+
+Using JSON files to persist device settings.
+
+Problem it Solves
+
+Hardcoding WiFi credentials in firmware is impractical.
+Devices must store configuration data locally so it survives reboot or power loss.
+
+This example stores WiFi credentials in a configuration file.

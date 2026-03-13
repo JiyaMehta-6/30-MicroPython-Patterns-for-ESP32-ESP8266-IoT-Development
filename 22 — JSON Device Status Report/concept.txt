@@ -1,0 +1,19 @@
+Concept
+
+Creating structured JSON messages for device status.
+
+Packaging system information into a format that servers understand.
+
+Problem it Solves
+
+Cloud services expect structured device reports containing:
+
+device name
+
+sensor values
+
+uptime
+
+operational status
+
+This example builds a JSON status payload.

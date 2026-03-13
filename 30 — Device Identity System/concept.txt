@@ -1,0 +1,19 @@
+Concept
+
+Using the ESP unique hardware ID.
+
+Creating a unique device identifier.
+
+Problem it Solves
+
+IoT systems need a unique identity for each device so that servers can distinguish them.
+
+Typical uses:
+
+device registration
+
+authentication
+
+telemetry tracking
+
+This example generates a unique ID using the ESP chip.

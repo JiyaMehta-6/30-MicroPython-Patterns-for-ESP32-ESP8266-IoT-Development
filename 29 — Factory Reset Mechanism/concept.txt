@@ -1,0 +1,19 @@
+Concept
+
+Restoring device settings to default configuration.
+
+Removing stored configuration files.
+
+Problem it Solves
+
+Users may misconfigure devices. A factory reset restores the device to its original state.
+
+Common triggers:
+
+button press at boot
+
+web interface reset command
+
+remote command
+
+This example deletes the configuration file.

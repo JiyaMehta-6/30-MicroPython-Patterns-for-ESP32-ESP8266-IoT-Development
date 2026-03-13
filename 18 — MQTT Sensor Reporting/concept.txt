@@ -1,0 +1,17 @@
+Concept
+
+Periodically publishing sensor data using MQTT.
+
+Problem it Solves
+
+Many IoT devices function as data collectors that send measurements to cloud dashboards or databases.
+
+Examples include:
+
+environmental monitoring
+
+industrial telemetry
+
+smart home sensors
+
+This example simulates sending sensor readings.

@@ -1,0 +1,17 @@
+Concept
+
+Generating dynamic HTML pages from the ESP.
+
+Displaying real-time device data.
+
+Problem it Solves
+
+IoT devices often present device status through a dashboard, such as:
+
+uptime
+
+sensor values
+
+connection status
+
+This example creates a simple device dashboard.

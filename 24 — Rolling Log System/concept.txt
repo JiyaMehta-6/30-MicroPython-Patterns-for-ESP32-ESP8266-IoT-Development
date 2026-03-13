@@ -1,0 +1,11 @@
+Concept
+
+Preventing log files from growing indefinitely.
+
+Implementing a simple size-limited logging system.
+
+Problem it Solves
+
+ESP devices have very limited flash storage. If logs grow without limits, the filesystem eventually fills up and the device fails.
+
+A rolling log ensures the log file resets after reaching a certain size.

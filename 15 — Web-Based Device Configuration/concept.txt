@@ -1,0 +1,17 @@
+Concept
+
+Accepting user input from a webpage.
+
+Updating device configuration using HTTP requests.
+
+Problem it Solves
+
+Many devices allow configuration through a web interface, where users can:
+
+change device name
+
+update parameters
+
+configure behavior
+
+This example demonstrates changing a device name through the browser.

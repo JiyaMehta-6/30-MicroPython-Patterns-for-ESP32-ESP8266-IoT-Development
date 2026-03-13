@@ -1,0 +1,19 @@
+Concept
+
+Sending data at regular intervals to a server.
+
+Creating a simple telemetry loop.
+
+Problem it Solves
+
+IoT devices frequently send periodic sensor updates to cloud platforms for monitoring or logging.
+
+Examples:
+
+environmental sensors
+
+smart home systems
+
+industrial monitoring
+
+This example sends data every 10 seconds.

@@ -1,0 +1,17 @@
+Concept
+
+Making HTTP requests from ESP8266 / ESP32 using MicroPython.
+
+Using urequests to fetch data from a remote server.
+
+Problem it Solves
+
+Many IoT devices need to retrieve information from web APIs, such as:
+
+weather data
+
+device configuration
+
+cloud commands
+
+This example shows how the ESP can request data from a web server.

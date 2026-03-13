@@ -1,0 +1,12 @@
+Concept
+
+Monitoring WiFi connection status.
+
+Automatically reconnecting when the network drops.
+
+Implementing basic connection retry logic.
+
+Problem it Solves
+
+In real IoT deployments, WiFi connections drop frequently due to router resets, signal issues, or power interruptions.
+Devices must detect disconnections and reconnect automatically without manual intervention.

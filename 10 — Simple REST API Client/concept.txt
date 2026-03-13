@@ -1,0 +1,19 @@
+Concept
+
+Communicating with REST APIs.
+
+Performing multiple types of requests to interact with a server.
+
+Problem it Solves
+
+Many IoT backends expose REST APIs for device control.
+
+Devices may need to:
+
+fetch configuration
+
+update status
+
+send telemetry
+
+This example shows a basic REST client workflow.

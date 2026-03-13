@@ -1,0 +1,11 @@
+Concept
+
+Running a minimal HTTP server on ESP8266 / ESP32.
+
+Accepting connections from a browser on the same network.
+
+Problem it Solves
+
+Instead of needing an external app, many IoT devices expose a local web interface that allows users to interact with the device through a browser.
+
+This example creates a simple web server that returns a webpage.

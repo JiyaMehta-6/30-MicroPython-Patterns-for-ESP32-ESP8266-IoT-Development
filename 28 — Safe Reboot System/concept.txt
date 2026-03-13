@@ -1,0 +1,17 @@
+Concept
+
+Restarting the device using MicroPython.
+
+Allowing controlled restarts when required.
+
+Problem it Solves
+
+Devices sometimes need to restart themselves safely after:
+
+configuration updates
+
+firmware updates
+
+critical errors
+
+A controlled reboot helps restore a clean system state.

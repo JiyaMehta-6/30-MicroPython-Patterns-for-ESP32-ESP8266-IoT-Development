@@ -1,0 +1,19 @@
+Concept
+
+Switching ESP into Access Point mode.
+
+Allowing other devices to connect directly to the ESP.
+
+Problem it Solves
+
+When an IoT device is first powered on, it usually does not know the WiFi credentials.
+
+Many devices solve this by:
+
+Creating their own WiFi hotspot
+
+Allowing the user to connect
+
+Providing configuration through a browser or app
+
+This example creates the initial setup network.

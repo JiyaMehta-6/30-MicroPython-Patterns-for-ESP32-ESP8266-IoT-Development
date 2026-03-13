@@ -1,0 +1,17 @@
+Concept
+
+Storing device configuration in a JSON file.
+
+Separating configuration from application logic.
+
+Problem it Solves
+
+Hardcoding configuration inside the firmware is fragile. Changing settings would require re-uploading code every time.
+
+Using a configuration file allows:
+
+easy updates
+
+persistent settings
+
+cleaner program structure

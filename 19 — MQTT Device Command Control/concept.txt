@@ -1,0 +1,19 @@
+Concept
+
+Using MQTT messages to control hardware actions.
+
+Implementing remote command handling.
+
+Problem it Solves
+
+Instead of polling HTTP endpoints, IoT systems often use MQTT to send commands directly to devices.
+
+Example commands:
+
+turn relay ON/OFF
+
+start device operation
+
+reset device
+
+This example controls an LED using MQTT messages.

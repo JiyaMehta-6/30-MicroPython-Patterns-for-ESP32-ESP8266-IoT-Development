@@ -1,0 +1,19 @@
+Concept
+
+Parsing JSON responses from web APIs.
+
+Extracting useful data from server responses.
+
+Problem it Solves
+
+Most modern APIs return JSON data, which the device must parse to extract meaningful values.
+
+Examples:
+
+weather services
+
+configuration servers
+
+remote device control
+
+This example retrieves JSON data and reads specific fields.

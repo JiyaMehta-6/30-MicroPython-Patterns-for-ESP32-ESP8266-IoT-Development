@@ -1,0 +1,15 @@
+Concept
+
+Parsing HTTP request URLs.
+
+Using browser commands to control hardware.
+
+Problem it Solves
+
+Web interfaces often allow users to control physical devices remotely.
+
+This example lets a browser:
+
+turn LED ON
+
+turn LED OFF

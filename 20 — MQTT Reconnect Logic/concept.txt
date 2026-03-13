@@ -1,0 +1,17 @@
+Concept
+
+Detecting lost MQTT connections.
+
+Automatically reconnecting to the broker.
+
+Problem it Solves
+
+MQTT connections can drop because of:
+
+network interruptions
+
+broker restarts
+
+router resets
+
+Devices must detect failures and reconnect automatically to remain functional.

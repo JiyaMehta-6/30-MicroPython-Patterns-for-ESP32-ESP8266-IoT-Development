@@ -1,0 +1,10 @@
+[project]
+name = "embeddeds-starter-pack"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "network>=0.1",
+    "urequests>=0.1.2",
+]

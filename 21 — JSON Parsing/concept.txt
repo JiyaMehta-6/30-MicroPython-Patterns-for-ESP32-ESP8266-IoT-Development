@@ -1,0 +1,11 @@
+Concept
+
+Working with JSON data structures in MicroPython.
+
+Converting JSON strings into Python dictionaries.
+
+Problem it Solves
+
+Most IoT systems communicate using JSON, especially when exchanging configuration or sensor data.
+
+Devices must be able to parse incoming JSON messages to extract meaningful values.

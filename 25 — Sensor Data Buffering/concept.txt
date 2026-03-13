@@ -1,0 +1,17 @@
+Concept
+
+Temporarily storing sensor data in memory buffers.
+
+Sending data in batches instead of individually.
+
+Problem it Solves
+
+Sending every sensor reading immediately can cause:
+
+excessive network traffic
+
+power consumption
+
+unstable connections
+
+Instead, devices often buffer data and transmit it periodically.

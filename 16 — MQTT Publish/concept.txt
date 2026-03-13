@@ -1,0 +1,17 @@
+Concept
+
+Connecting an ESP device to an MQTT broker.
+
+Publishing messages to an MQTT topic.
+
+Problem it Solves
+
+IoT devices often need to send data to other systems without using HTTP repeatedly. MQTT provides:
+
+lightweight communication
+
+low bandwidth usage
+
+real-time messaging
+
+This example publishes a simple message to a topic.

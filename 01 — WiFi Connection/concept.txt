@@ -1,0 +1,12 @@
+Concept
+
+Using the station interface to connect an ESP8266/ESP32 to a WiFi network.
+
+Checking connection status with isconnected().
+
+Retrieving device network information using ifconfig().
+
+Problem it Solves
+
+Before an ESP device can send data, host a server, or communicate with cloud services, it must join a WiFi network.
+This example shows the basic process of connecting to a router and confirming the connection.

@@ -1,0 +1,11 @@
+Concept
+
+Integrating sensor data with a web interface.
+
+Serving real-time values via HTTP.
+
+Problem it Solves
+
+IoT devices frequently expose sensor data locally, allowing users to view readings without needing a cloud platform.
+
+This example simulates a sensor reading displayed on a webpage.
